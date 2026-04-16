@@ -1,0 +1,515 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Phuong Nguyen Group</title>
+
+<style>
+  body{
+    margin:0;
+    font-family: Arial;
+    background:#f5e6d3;
+    color:#4a2f1b;
+  }
+
+  .navbar{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 30px;
+    background:#d2b48c;
+    position:sticky;
+    top:0;
+  }
+
+  .navbar a{
+    color:#3b2414;
+    margin:0 10px;
+    text-decoration:none;
+    font-size:14px;
+    font-weight:500;
+  }
+
+  .hero{
+    height:300px;
+    background: linear-gradient(135deg,#d2b48c,#c49a6c);
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    flex-direction:column;
+    text-align:center;
+    font-size:40px;
+    font-weight:bold;
+    color:#3b2414;
+    text-shadow:0 0 10px rgba(255,255,255,0.4);
+  }
+
+  .section{
+    padding:30px;
+  }
+
+  .card{
+    background:#fffaf3;
+    padding:20px;
+    margin:15px 0;
+    border-radius:14px;
+    border:1px solid #e0c3a0;
+    box-shadow:0 5px 15px rgba(0,0,0,0.05);
+  }
+
+  .card:hover{
+    transform:translateY(-3px);
+    transition:0.2s;
+  }
+
+  .title{
+    font-size:22px;
+    margin-bottom:10px;
+    color:#5a3a22;
+  }
+
+  .post-date{
+    color:#8b6b4a;
+    font-size:12px;
+  }
+
+  a{
+    color:#8b5e34;
+    text-decoration:none;
+    font-weight:500;
+  }
+
+  a:hover{
+    color:#5a3a22;
+  }
+
+  footer{
+    padding:20px;
+    text-align:center;
+    background:#d2b48c;
+    color:#3b2414;
+    margin-top:40px;
+  }
+
+  .product-grid{
+    display:grid;
+    grid-template-columns:repeat(3, 1fr);
+    gap:15px;
+    margin-top:15px;
+    justify-items:center;
+  }
+
+  .product-card{
+    background:#fffaf3;
+    border:1px solid #000;
+    border-radius:14px;
+    padding:15px;
+    display:flex;
+    flex-direction:column;
+    gap:10px;
+    width:100%;
+    max-width:260px;
+  }
+
+  .product-box{
+    width:100%;
+    aspect-ratio:1/1;
+    background:#f5e6d3;
+    border:1px solid #000;
+    border-radius:10px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-size:12px;
+    color:#4a2f1b;
+  }
+
+  .buy-btn{
+    display:inline-block;
+    padding:10px;
+    text-align:center;
+    background:#3b2414;
+    color:#fff;
+    border-radius:10px;
+    text-decoration:none;
+    font-weight:bold;
+  }
+
+  .buy-btn:hover{
+    background:#5a3a22;
+  }
+</style>
+
+</head>
+
+<body>
+
+<!-- NAV -->
+<div class="navbar">
+  <div><b>Phuong Nguyen Group 🦫</b></div>
+  <div>
+    <button class="buy-btn" onclick="loginGoogle()" style="margin-right:10px">Login</button>
+    <button class="buy-btn" onclick="loginGoogle()">Sign up</button>
+  </div>
+</div>
+
+<div>
+<!-- HERO -->
+<div class="hero">
+  PHUONG NGUYEN GROUP 🦫🤎
+</div>
+<!-- MERCH -->
+<div class="section">
+  <h2>Phuong Thich Nghe Nhac - Merch 🛍️</h2>
+
+  <div class="product-grid">
+
+    <div class="product-card">
+      <div class="product-box">Keychain EP Album</div>
+      <div class="title">Lovely Mid - Autumn - Festival</div>
+      <p>Item</p>
+      <a class="buy-btn" href="https://www.facebook.com/messages/t/61571999066913/" target="_blank">BUY NOW</a>
+    </div>
+
+    <div class="product-card">
+      <div class="product-box">Keychain Christmas</div>
+      <div class="title">Christmas Is Coming ❄️</div>
+      <p>Item</p>
+      <a class="buy-btn" href="https://www.facebook.com/messages/t/61571999066913/" target="_blank">BUY NOW</a>
+    </div>
+
+    <div class="product-card">
+      <div class="product-box">Keychain EP Album</div>
+      <div class="title">Life Is Everything ❤️</div>
+      <p>Item 📅</p>
+      <a class="buy-btn" href="https://www.facebook.com/messages/t/61571999066913/" target="_blank">BUY NOW</a>
+    </div>
+
+  </div>
+</div>
+
+<!-- SPOTIFY -->
+<div class="section">
+  <h2>Spotify 🎧</h2>
+  <div class="card">
+    <iframe style="border-radius:12px"
+      src="https://open.spotify.com/embed/playlist/4e9bVogBdaJogm3gXXuaXT"
+      width="100%" height="352" frameborder="0"
+      allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"></iframe>
+  </div>
+</div>
+
+<!-- PLAYLISTS -->
+<div class="section">
+  <h2>Official Playlists from YouTube 🎧</h2>
+
+  <div class="product-grid">
+
+    <div class="product-card">
+      <div class="product-box">Chilling Music</div>
+      <div class="title">Chilling for study, relax and sleep</div>
+      <p>Playlists chilling for study, relax and sleep</p>
+      <a class="buy-btn" href="https://www.youtube.com/playlist?list=PLHNH0gHWEwry9XEc_Tnz1X77DkFR2waez" target="_blank">WATCH NOW</a>
+    </div>
+
+    <div class="product-card">
+      <div class="product-box">Events</div>
+      <div class="title">EVENTS PLAYLISTS 🎪</div>
+      <p>Event playlist</p>
+      <a class="buy-btn" href="https://www.youtube.com/playlist?list=PLHNH0gHWEwrzePnXD5HelqOmH4o4nixq7" target="_blank">WATCH NOW</a>
+    </div>
+
+    <div class="product-card">
+      <div class="product-box">Official MV</div>
+      <div class="title">OFFICIAL MUSIC VIDEOS 🎬</div>
+      <p>All PTNN's Official Music Videos</p>
+      <a class="buy-btn" href="https://www.youtube.com/playlist?list=PLHNH0gHWEwrxBB4b9zrcrbf9MAERSkzIY" target="_blank">WATCH NOW</a>
+    </div>
+
+  </div>
+</div>
+
+<!-- COMPUTER STORE -->
+<div class="section">
+  <h2>Phuong Nguyen Computer Store 💻</h2>
+
+  <div class="product-grid">
+
+    <div class="product-card">
+      <div class="product-box">DỊCH VỤ CÀI macOS</div>
+      <div class="title">DỊCH VỤ CÀI macOS</div>
+      <p>100k / 1 version</p>
+      <a class="buy-btn" href="https://www.facebook.com/messages/t/637525099437989" target="_blank">BUY NOW</a>
+    </div>
+
+    <div class="product-card">
+      <div class="product-box">Windows Service</div>
+      <div class="title">Windows</div>
+      <p>40k / 1 version</p>
+      <a class="buy-btn" href="https://www.facebook.com/messages/t/637525099437989" target="_blank">BUY NOW</a>
+    </div>
+
+    <div class="product-card">
+      <div class="product-box">Empty drive</div>
+      <div class="title">Portable hard drive</div>
+      <p>500k</p>
+      <a class="buy-btn" href="https://www.facebook.com/messages/t/637525099437989/" target="_blank">BUY NOW</a>
+    </div>
+
+    <div class="product-card">
+      <div class="product-box">OS combo</div>
+      <div class="title">Installer drive - OS combo</div>
+      <p>14 macOS + Windows 10 + Windows 11</p>
+      <a class="buy-btn" href="https://www.facebook.com/messages/t/637525099437989/" target="_blank">BUY NOW</a>
+    </div>
+
+    <div class="product-card">
+      <div class="product-box">macOS pack</div>
+      <div class="title">14 macOS versions</div>
+      <p>1.760.000 VND - contact shop</p>
+      <a class="buy-btn" href="https://www.facebook.com/messages/t/637525099437989/" target="_blank">BUY NOW</a>
+    </div>
+
+    <div class="product-card">
+      <div class="product-box">Full combo</div>
+      <div class="title">14 macOS + Win10 + Win11</div>
+      <p>1.800.000 VND - contact shop</p>
+      <a class="buy-btn" href="https://www.facebook.com/messages/t/637525099437989/" target="_blank">BUY NOW</a>
+    </div>
+
+    <div class="product-card">
+      <div class="product-box">Custom</div>
+      <div class="title">Custom build</div>
+      <p>Choose macOS & Windows versions</p>
+      <a class="buy-btn" href="https://www.facebook.com/messages/t/637525099437989/" target="_blank">BUY NOW</a>
+    </div>
+
+  </div>
+</div>
+
+<!-- POSTS -->
+<div class="section">
+
+  <h2>Community posts from Fans and Phuong Nguyen Group ✍️</h2>
+
+  <div class="card">
+    <input id="nameInput" placeholder="Name" style="width:100%;padding:10px">
+    <textarea id="contentInput" placeholder="Content" style="width:100%;height:100px"></textarea>
+    <button class="buy-btn" onclick="addPost()">Post</button>
+  </div>
+
+  <!-- Scrollable post container -->
+  <div id="postContainer" style="max-height:400px; overflow-y:auto; border:1px solid #000; border-radius:14px; padding:10px; background:#fffaf3;">
+    <div id="postList"></div>
+  </div>
+
+</div>
+
+<!-- FIREBASE + ADVANCED SYSTEM -->
+<script type="module">
+import { initializeApp } from "https://www.gstatic.com/firebasejs/10.12.0/firebase-app.js";
+import { getFirestore, collection, addDoc, onSnapshot, query, orderBy, limit } from "https://www.gstatic.com/firebasejs/10.12.0/firebase-firestore.js";
+
+// 🔥 YOUR FIREBASE CONFIG (replace later)
+const firebaseConfig = { 
+  apiKey: "AIzaSyDH_fhclZxDpQ-uhD20Qazpj5X2r9ga5Is", 
+  authDomain: "my-website-62bef.firebaseapp.com", 
+  projectId: "my-website-62bef", 
+  storageBucket: "my-website-62bef.firebasestorage.app", 
+  messagingSenderId: "704403523591", 
+  appId: "1:704403523591:web:3bdab6f59c1dc8dda102a2" 
+};
+
+const app = initializeApp(firebaseConfig);
+const db = getFirestore(app);
+
+// --- PROTECTION ---
+const RATE_LIMIT_MS = 5000;
+const MAX_LENGTH = 300;
+let lastPostTime = 0;
+
+function isSpam(content){
+  const banned = ["http://","https://","www.","spam","hack"];
+  return banned.some(w => content.toLowerCase().includes(w));
+}
+
+// --- LOAD POSTS REALTIME ---
+const q = query(collection(db, "posts"), orderBy("time", "desc"), limit(50));
+
+onSnapshot(q, (snapshot)=>{
+  let html = '';
+  snapshot.forEach(doc=>{
+    const p = doc.data();
+    html += `<div class="card"><div class="title">${p.name}</div><p>${p.content}</p></div>`;
+  });
+  document.getElementById('postList').innerHTML = html;
+});
+
+// --- ADD POST ---
+window.addPost = async function(){
+  const now = Date.now();
+
+  if(now - lastPostTime < RATE_LIMIT_MS){
+    alert("⛔ Please wait!");
+    return;
+  }
+
+  let name = document.getElementById('nameInput').value.trim();
+  let content = document.getElementById('contentInput').value.trim();
+
+  if(!name || !content){
+    alert("⚠ Fill all fields!");
+    return;
+  }
+
+  if(content.length > MAX_LENGTH){
+    alert("⚠ Too long!");
+    return;
+  }
+
+  if(isSpam(content)){
+    alert("🚫 Spam detected!");
+    return;
+  }
+
+  await addDoc(collection(db, "posts"), {
+    name,
+    content,
+    time: Date.now()
+  });
+
+  document.getElementById('contentInput').value='';
+  lastPostTime = now;
+}
+// =====================
+// 🔐 GOOGLE LOGIN
+// =====================
+import { getAuth, GoogleAuthProvider, signInWithPopup, onAuthStateChanged } from "https://www.gstatic.com/firebasejs/10.12.0/firebase-auth.js";
+const auth = getAuth(app);
+const provider = new GoogleAuthProvider();
+
+window.loginGoogle = async function(){
+  await signInWithPopup(auth, provider);
+}
+
+onAuthStateChanged(auth, (user)=>{
+  if(user){
+    console.log("Logged in:", user.email);
+    window.currentUser = user;
+  }
+});
+
+// =====================
+// 🖼️ IMAGE UPLOAD (Firebase Storage)
+// =====================
+import { getStorage, ref, uploadBytes, getDownloadURL } from "https://www.gstatic.com/firebasejs/10.12.0/firebase-storage.js";
+const storage = getStorage(app);
+
+async function uploadImage(file){
+  const storageRef = ref(storage, 'posts/' + Date.now() + file.name);
+  await uploadBytes(storageRef, file);
+  return await getDownloadURL(storageRef);
+}
+
+// =====================
+// 🧠 ADMIN SYSTEM
+// =====================
+const ADMIN_EMAIL = "ptnn.musicgroup@gmail.com";
+
+function isAdmin(){
+  return window.currentUser && window.currentUser.email === ADMIN_EMAIL;
+}
+
+// =====================
+// 🛒 ORDER SYSTEM
+// =====================
+import { addDoc as addOrder } from "https://www.gstatic.com/firebasejs/10.12.0/firebase-firestore.js";
+
+window.orderProduct = async function(name){
+  await addOrder(collection(db, "orders"),{
+    product:name,
+    user: window.currentUser ? window.currentUser.email : "guest",
+    time: Date.now()
+  });
+  alert("✅ Order sent!");
+}
+
+// =====================
+// 📦 PRODUCT DB LOAD
+// =====================
+const productQuery = query(collection(db, "products"));
+onSnapshot(productQuery, (snapshot)=>{
+  console.log("Products synced");
+});
+
+// =====================
+// ✏️ EXTEND POST (IMAGE + ADMIN DELETE)
+// =====================
+window.addPost = async function(){
+  const now = Date.now();
+
+  if(now - lastPostTime < RATE_LIMIT_MS){
+    alert("⛔ Please wait!");
+    return;
+  }
+
+  let name = document.getElementById('nameInput').value.trim();
+  let content = document.getElementById('contentInput').value.trim();
+  let file = document.getElementById('imgInput')?.files[0];
+
+  if(!name || !content){
+    alert("⚠ Fill all fields!");
+    return;
+  }
+
+  let imageUrl = "";
+  if(file){
+    imageUrl = await uploadImage(file);
+  }
+
+  await addDoc(collection(db, "posts"), {
+    name,
+    content,
+    image: imageUrl,
+    time: Date.now()
+  });
+
+  document.getElementById('contentInput').value='';
+  lastPostTime = now;
+}
+
+// UPDATE RENDER WITH IMAGE + DELETE
+onSnapshot(q, (snapshot)=>{
+  let html = '';
+  snapshot.forEach(doc=>{
+    const p = doc.data();
+    html += `<div class="card">
+      <div class="title">${p.name}</div>
+      <p>${p.content}</p>
+      ${p.image ? `<img src="${p.image}" style="width:100%;border-radius:10px;margin-top:10px">` : ""}
+      ${isAdmin() ? `<button onclick="deletePost('${doc.id}')">🗑 Delete</button>` : ""}
+    </div>`;
+  });
+  document.getElementById('postList').innerHTML = html;
+});
+
+import { deleteDoc, doc } from "https://www.gstatic.com/firebasejs/10.12.0/firebase-firestore.js";
+window.deletePost = async function(id){
+  if(!isAdmin()) return alert("No permission");
+  await deleteDoc(doc(db, "posts", id));
+}
+
+</script>
+
+<footer>
+  <div style="font-size:12px; line-height:1.6;">
+    <h3 style="font-size:14px; margin:5px 0;">🦫 2026 Copyright by Phuong Nguyen Group - All rights reserved 🤎</h3>
+    <h2 style="font-size:13px; margin:5px 0;">Page created by Phuong Me Dev 🧋🦫</h2>
+    <p style="margin:5px 0;">Email: ptnn.musicgroup@gmail.com</p>
+    <p style="margin:5px 0;">Phone number: +84843340112</p>
+    <p style="margin:5px 0;">GitHub  -  Netlify  -  Firebase</p>
+  </div>
+</footer>
+
+</body>
+</html>
